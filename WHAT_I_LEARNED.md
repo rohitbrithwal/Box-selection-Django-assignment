@@ -1,12 +1,11 @@
 # What I Learned
 
-> The assignment explicitly says this must be in your own words, not
-> AI-generated — write this yourself after actually going through the code
-> and running it. A few prompts to get you started (delete these once you've
-> written your own answer):
->
-> - What was the trickiest part of the box-selection algorithm to reason about?
-> - Was there anything in the Django/DRF setup that was new to you?
-> - If you changed anything the AI generated, why?
-> - What would you do differently with more time (e.g. real bin-packing,
->   per-product fill efficiency, multi-box splitting for oversized orders)?
+This assignment helped me understand Django development in a more practical way.
+
+1. I learned how to connect Django models with views, URLs, serializers and the admin panel, and how to integrate the box recommendation functionality into the API flow.
+
+2. I understood how the box selection logic works by checking product dimensions, rotation, weight capacity and available volume.
+
+3. I learned how to create and run Django tests and use management commands to add sample data. Running all 17 tests also helped me understand the Django testing workflow better.
+
+4. While testing the APIs on Windows, I faced some issues with curl and JSON formatting, which helped me understand how different terminal environments handle commands differently.
